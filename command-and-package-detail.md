@@ -4,6 +4,7 @@ npm install hbs :- # Command for Rendering Templates with Data And Advanced Temp
 
 
 1.) https://git-scm.com
+2.) ssh-keygen -t rsa -b 4096 -C 'yourenail@gmail.com' :- For git ssh key
 
 
 
