@@ -6,4 +6,10 @@
            (ii) nodemon
 4.) Command line argument :- process.argv
 5.) Yargs:- parsing command args array
-6.) Workign with JSON:-             
+6.) Workign with JSON:-   
+
+
+Express Middleware:- app.use(req,res, next) => {
+//Your code 
+next()
+}          
