@@ -1,2 +1,2 @@
-npm install hbs :- # Command for Rendering Templates with Data And Advanced Templating
+npm install hbs :- # Command for Rendering Templates with Data And Advanced Templating(hbs.registerPartials())
 
