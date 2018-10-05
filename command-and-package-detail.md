@@ -52,4 +52,9 @@ For Testing node js app
 
 2.) https://github.com/visionmedia/supertest (information about module supertest)
 
+-------------------------ORM------------------------
+
+1.) npm i mongoose@version :- For ORM For mongoDb
+2.) Mongooses Validatores
+3.) Mongoose Schemas
 
