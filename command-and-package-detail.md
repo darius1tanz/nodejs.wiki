@@ -55,6 +55,10 @@ For Testing node js app
 -------------------------ORM------------------------
 
 1.) npm i mongoose@version :- For ORM For mongoDb
+
 2.) Mongooses Validatores
+
 3.) Mongoose Schemas
 
+---------------------Postman-----------------------------
+1.) 
